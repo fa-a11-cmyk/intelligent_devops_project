@@ -1,0 +1,26 @@
+{
+  "classification": {
+    "reliable": false,
+    "n_cases": 2,
+    "n_classes": 1,
+    "reason": "Pas assez de cas pour la classification (n_cases=2, min recommand\u00e9=10)."
+  },
+  "regression": {
+    "reliable": false,
+    "n_cases": 2,
+    "reason": "Pas assez de cas pour la r\u00e9gression (n_cases=2, min recommand\u00e9=5)."
+  },
+  "classification_report": {
+    "reliable": false,
+    "reason": "Pas assez de cas pour la classification (n_cases=2, min recommand\u00e9=10).",
+    "accuracy": null,
+    "precision": null,
+    "recall": null,
+    "f1": null
+  },
+  "regression_report": {
+    "reliable": false,
+    "reason": "Pas assez de cas pour la r\u00e9gression (n_cases=2, min recommand\u00e9=5).",
+    "mae_minutes": null
+  }
+}

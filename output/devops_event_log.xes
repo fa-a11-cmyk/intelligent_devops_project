@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<log xes.version="1849-2016" xes.features="nested-attributes" xmlns="http://www.xes-standard.org/">
+	<extension name="Time" prefix="time" uri="http://www.xes-standard.org/time.xesext" />
+	<extension name="Concept" prefix="concept" uri="http://www.xes-standard.org/concept.xesext" />
+	<extension name="Organizational" prefix="org" uri="http://www.xes-standard.org/org.xesext" />
+	<string key="origin" value="csv" />
+	<trace>
+		<string key="concept:name" value="Smartovateai Website" />
+		<event>
+			<string key="concept:name" value="Set Up GitHub Repository" />
+			<date key="time:timestamp" value="2025-06-11T00:00:00" />
+			<string key="org:resource" value="RF" />
+			<string key="status" value="Achieved" />
+			<string key="project" value="Smartovateai Website" />
+			<string key="phase" value="Build" />
+		</event>
+		<event>
+			<string key="concept:name" value="Analyze E-learning Template Structure" />
+			<date key="time:timestamp" value="2025-06-12T00:00:00" />
+			<string key="org:resource" value="RF" />
+			<string key="status" value="Achieved" />
+			<string key="project" value="Smartovateai Website" />
+			<string key="phase" value="Plan" />
+		</event>
+		<event>
+			<string key="concept:name" value="Define Website Content and Features" />
+			<date key="time:timestamp" value="2025-06-13T00:00:00" />
+			<string key="org:resource" value="WC" />
+			<string key="status" value="Achieved" />
+			<string key="project" value="Smartovateai Website" />
+			<string key="phase" value="Plan" />
+		</event>
+		<event>
+			<string key="concept:name" value="Set Up AWS EKS Cluster" />
+			<date key="time:timestamp" value="2025-06-19T00:00:00" />
+			<string key="org:resource" value="AN" />
+			<string key="status" value="Achieved" />
+			<string key="project" value="Smartovateai Website" />
+			<string key="phase" value="Deploy" />
+		</event>
+		<event>
+			<string key="concept:name" value="Customize Home Page" />
+			<date key="time:timestamp" value="2025-06-19T00:00:00" />
+			<string key="org:resource" value="AZ" />
+			<string key="status" value="Achieved" />
+			<string key="project" value="Smartovateai Website" />
+			<string key="phase" value="Build" />
+		</event>
+		<event>
+			<string key="concept:name" value="Create Pricing Page" />
+			<date key="time:timestamp" value="2025-06-20T00:00:00" />
+			<string key="org:resource" value="WC" />
+			<string key="status" value="Achieved" />
+			<string key="project" value="Smartovateai Website" />
+			<string key="phase" value="Build" />
+		</event>
+		<event>
+			<string key="concept:name" value="Create Contact Page with Form" />
+			<date key="time:timestamp" value="2025-06-23T00:00:00" />
+			<string key="org:resource" value="HA" />
+			<string key="status" value="Achieved" />
+			<string key="project" value="Smartovateai Website" />
+			<string key="phase" value="Build" />
+		</event>
+		<event>
+			<string key="concept:name" value="Create Certifications Page" />
+			<date key="time:timestamp" value="2025-06-23T00:00:00" />
+			<string key="org:resource" value="WC" />
+			<string key="status" value="Achieved" />
+			<string key="project" value="Smartovateai Website" />
+			<string key="phase" value="Build" />
+		</event>
+		<event>
+			<string key="concept:name" value="Test Website Responsiveness" />
+			<date key="time:timestamp" value="2025-06-24T00:00:00" />
+			<string key="org:resource" value="AZ" />
+			<string key="status" value="Achieved" />
+			<string key="project" value="Smartovateai Website" />
+			<string key="phase" value="Monitoring" />
+		</event>
+		<event>
+			<string key="concept:name" value="Set Up ClickUp Workspace for Team Collaboration" />
+			<date key="time:timestamp" value="2025-06-25T00:00:00" />
+			<string key="org:resource" value="AB" />
+			<string key="status" value="Achieved" />
+			<string key="project" value="Smartovateai Website" />
+			<string key="phase" value="Build" />
+		</event>
+		<event>
+			<string key="concept:name" value="Create an API of the Certifications" />
+			<date key="time:timestamp" value="2025-06-26T00:00:00" />
+			<string key="org:resource" value="AB" />
+			<string key="status" value="Achieved" />
+			<string key="project" value="Smartovateai Website" />
+			<string key="phase" value="Code" />
+		</event>
+		<event>
+			<string key="concept:name" value="Create Dockerfile for Containerization" />
+			<date key="time:timestamp" value="2025-06-30T00:00:00" />
+			<string key="org:resource" value="AN" />
+			<string key="status" value="Achieved" />
+			<string key="project" value="Smartovateai Website" />
+			<string key="phase" value="Code" />
+		</event>
+		<event>
+			<string key="concept:name" value="Prepare Pricing Backend with Flask" />
+			<date key="time:timestamp" value="2025-07-04T00:00:00" />
+			<string key="org:resource" value="ZR" />
+			<string key="status" value="Achieved" />
+			<string key="project" value="Smartovateai Website" />
+			<string key="phase" value="Code" />
+		</event>
+		<event>
+			<string key="concept:name" value="Add Kubernetes Manifests" />
+			<date key="time:timestamp" value="2025-07-04T00:00:00" />
+			<string key="org:resource" value="AZ" />
+			<string key="status" value="Achieved" />
+			<string key="project" value="Smartovateai Website" />
+			<string key="phase" value="Deploy" />
+		</event>
+		<event>
+			<string key="concept:name" value="Set Up GitHub Actions for CI/CD" />
+			<date key="time:timestamp" value="2025-07-10T00:00:00" />
+			<string key="org:resource" value="AN" />
+			<string key="status" value="Achieved" />
+			<string key="project" value="Smartovateai Website" />
+			<string key="phase" value="Deploy" />
+		</event>
+		<event>
+			<string key="concept:name" value="Deployment and Finalization" />
+			<date key="time:timestamp" value="2025-07-21T00:00:00" />
+			<string key="org:resource" value="AN" />
+			<string key="status" value="Achieved" />
+			<string key="project" value="Smartovateai Website" />
+			<string key="phase" value="Deploy" />
+		</event>
+		<event>
+			<string key="concept:name" value="Final Team Review and Documentation" />
+			<date key="time:timestamp" value="2025-07-23T00:00:00" />
+			<string key="org:resource" value="WC" />
+			<string key="status" value="To Do" />
+			<string key="project" value="Smartovateai Website" />
+			<string key="phase" value="Plan" />
+		</event>
+		<event>
+			<string key="concept:name" value="Monitor and Evaluate Project" />
+			<date key="time:timestamp" value="2025-07-25T00:00:00" />
+			<string key="org:resource" value="AN" />
+			<string key="status" value="To Do" />
+			<string key="project" value="Smartovateai Website" />
+			<string key="phase" value="Monitoring" />
+		</event>
+		<event>
+			<string key="concept:name" value="Configure Domain" />
+			<date key="time:timestamp" value="2025-07-29T00:00:00" />
+			<string key="org:resource" value="WC" />
+			<string key="status" value="Achieved" />
+			<string key="project" value="Smartovateai Website" />
+			<string key="phase" value="Build" />
+		</event>
+		<event>
+			<string key="concept:name" value="Optimize Website Performance" />
+			<date key="time:timestamp" value="2025-08-01T00:00:00" />
+			<string key="org:resource" value="AZ" />
+			<string key="status" value="Achieved" />
+			<string key="project" value="Smartovateai Website" />
+			<string key="phase" value="Monitoring" />
+		</event>
+		<event>
+			<string key="concept:name" value="Fix Identified Bugs" />
+			<date key="time:timestamp" value="2025-08-04T00:00:00" />
+			<string key="org:resource" value="AB" />
+			<string key="status" value="In Progress" />
+			<string key="project" value="Smartovateai Website" />
+			<string key="phase" value="Build" />
+		</event>
+	</trace>
+	<trace>
+		<string key="concept:name" value="Subul Platform" />
+		<event>
+			<string key="concept:name" value="Project Setup and Environment Configuration" />
+			<date key="time:timestamp" value="2025-06-12T00:00:00" />
+			<string key="org:resource" value="MIK" />
+			<string key="status" value="Achieved" />
+			<string key="project" value="Subul Platform" />
+			<string key="phase" value="Build" />
+		</event>
+		<event>
+			<string key="concept:name" value="Backend Development (Flask)" />
+			<date key="time:timestamp" value="2025-06-17T00:00:00" />
+			<string key="org:resource" value="LB" />
+			<string key="status" value="Achieved" />
+			<string key="project" value="Subul Platform" />
+			<string key="phase" value="Code" />
+		</event>
+		<event>
+			<string key="concept:name" value="Content Integration" />
+			<date key="time:timestamp" value="2025-06-25T00:00:00" />
+			<string key="org:resource" value="ZR" />
+			<string key="status" value="Achieved" />
+			<string key="project" value="Subul Platform" />
+			<string key="phase" value="Plan" />
+		</event>
+		<event>
+			<string key="concept:name" value="AI Model Development" />
+			<date key="time:timestamp" value="2025-07-04T00:00:00" />
+			<string key="org:resource" value="H" />
+			<string key="status" value="Achieved" />
+			<string key="project" value="Subul Platform" />
+			<string key="phase" value="Code" />
+		</event>
+		<event>
+			<string key="concept:name" value="Frontend Development (HTML, CSS, JS)" />
+			<date key="time:timestamp" value="2025-07-04T00:00:00" />
+			<string key="org:resource" value="LB" />
+			<string key="status" value="Achieved" />
+			<string key="project" value="Subul Platform" />
+			<string key="phase" value="Code" />
+		</event>
+		<event>
+			<string key="concept:name" value="Local Testing and Integration" />
+			<date key="time:timestamp" value="2025-07-08T00:00:00" />
+			<string key="org:resource" value="MIK" />
+			<string key="status" value="Achieved" />
+			<string key="project" value="Subul Platform" />
+			<string key="phase" value="Code" />
+		</event>
+		<event>
+			<string key="concept:name" value="Documentation and Handoff" />
+			<date key="time:timestamp" value="2025-07-16T00:00:00" />
+			<string key="org:resource" value="AB" />
+			<string key="status" value="To Do" />
+			<string key="project" value="Subul Platform" />
+			<string key="phase" value="Plan" />
+		</event>
+		<event>
+			<string key="concept:name" value="Azure Deployment Backup: Smartovate Account" />
+			<date key="time:timestamp" value="2025-07-21T00:00:00" />
+			<string key="org:resource" value="FA" />
+			<string key="status" value="In Progress" />
+			<string key="project" value="Subul Platform" />
+			<string key="phase" value="Deploy" />
+		</event>
+		<event>
+			<string key="concept:name" value="AWS Deployment: AWS Account of Caustaza" />
+			<date key="time:timestamp" value="2025-07-21T00:00:00" />
+			<string key="org:resource" value="RS" />
+			<string key="status" value="In Progress" />
+			<string key="project" value="Subul Platform" />
+			<string key="phase" value="Deploy" />
+		</event>
+		<event>
+			<string key="concept:name" value="AWS Deployment Backup: AWS Account of Caustaza Group" />
+			<date key="time:timestamp" value="2025-07-21T00:00:00" />
+			<string key="org:resource" value="EA" />
+			<string key="status" value="In Progress" />
+			<string key="project" value="Subul Platform" />
+			<string key="phase" value="Deploy" />
+		</event>
+		<event>
+			<string key="concept:name" value="Azure Deployment Backup: Smartovate Account" />
+			<date key="time:timestamp" value="2025-07-21T00:00:00" />
+			<string key="org:resource" value="LB" />
+			<string key="status" value="In Progress" />
+			<string key="project" value="Subul Platform" />
+			<string key="phase" value="Deploy" />
+		</event>
+	</trace>
+</log>

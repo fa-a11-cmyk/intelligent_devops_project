@@ -1,0 +1,33 @@
+concept:name,time:timestamp,org:resource,status,project,phase,case:concept:name,timestamp,time_offset_min
+Set Up GitHub Repository,2025-06-11 00:00:00+00:00,RF,Achieved,Smartovateai Website,Build,Smartovateai Website,2025-06-11 00:00:00+00:00,0.0
+Analyze E-learning Template Structure,2025-06-12 00:00:00+00:00,RF,Achieved,Smartovateai Website,Plan,Smartovateai Website,2025-06-12 00:00:00+00:00,1440.0
+Project Setup and Environment Configuration,2025-06-12 00:00:00+00:00,MIK,Achieved,Subul Platform,Build,Subul Platform,2025-06-12 00:00:00+00:00,1440.0
+Define Website Content and Features,2025-06-13 00:00:00+00:00,WC,Achieved,Smartovateai Website,Plan,Smartovateai Website,2025-06-13 00:00:00+00:00,2880.0
+Backend Development (Flask),2025-06-17 00:00:00+00:00,LB,Achieved,Subul Platform,Code,Subul Platform,2025-06-17 00:00:00+00:00,8640.0
+Set Up AWS EKS Cluster,2025-06-19 00:00:00+00:00,AN,Achieved,Smartovateai Website,Deploy,Smartovateai Website,2025-06-19 00:00:00+00:00,11520.0
+Customize Home Page,2025-06-19 00:00:00+00:00,AZ,Achieved,Smartovateai Website,Build,Smartovateai Website,2025-06-19 00:00:00+00:00,11520.0
+Create Pricing Page,2025-06-20 00:00:00+00:00,WC,Achieved,Smartovateai Website,Build,Smartovateai Website,2025-06-20 00:00:00+00:00,12960.0
+Create Contact Page with Form,2025-06-23 00:00:00+00:00,HA,Achieved,Smartovateai Website,Build,Smartovateai Website,2025-06-23 00:00:00+00:00,17280.0
+Create Certifications Page,2025-06-23 00:00:00+00:00,WC,Achieved,Smartovateai Website,Build,Smartovateai Website,2025-06-23 00:00:00+00:00,17280.0
+Test Website Responsiveness,2025-06-24 00:00:00+00:00,AZ,Achieved,Smartovateai Website,Monitoring,Smartovateai Website,2025-06-24 00:00:00+00:00,18720.0
+Content Integration,2025-06-25 00:00:00+00:00,ZR,Achieved,Subul Platform,Plan,Subul Platform,2025-06-25 00:00:00+00:00,20160.0
+Set Up ClickUp Workspace for Team Collaboration,2025-06-25 00:00:00+00:00,AB,Achieved,Smartovateai Website,Build,Smartovateai Website,2025-06-25 00:00:00+00:00,20160.0
+Create an API of the Certifications,2025-06-26 00:00:00+00:00,AB,Achieved,Smartovateai Website,Code,Smartovateai Website,2025-06-26 00:00:00+00:00,21600.0
+Create Dockerfile for Containerization,2025-06-30 00:00:00+00:00,AN,Achieved,Smartovateai Website,Code,Smartovateai Website,2025-06-30 00:00:00+00:00,27360.0
+Prepare Pricing Backend with Flask,2025-07-04 00:00:00+00:00,ZR,Achieved,Smartovateai Website,Code,Smartovateai Website,2025-07-04 00:00:00+00:00,33120.0
+Add Kubernetes Manifests,2025-07-04 00:00:00+00:00,AZ,Achieved,Smartovateai Website,Deploy,Smartovateai Website,2025-07-04 00:00:00+00:00,33120.0
+"Frontend Development (HTML, CSS, JS)",2025-07-04 00:00:00+00:00,LB,Achieved,Subul Platform,Code,Subul Platform,2025-07-04 00:00:00+00:00,33120.0
+AI Model Development,2025-07-04 00:00:00+00:00,H,Achieved,Subul Platform,Code,Subul Platform,2025-07-04 00:00:00+00:00,33120.0
+Local Testing and Integration,2025-07-08 00:00:00+00:00,MIK,Achieved,Subul Platform,Code,Subul Platform,2025-07-08 00:00:00+00:00,38880.0
+Set Up GitHub Actions for CI/CD,2025-07-10 00:00:00+00:00,AN,Achieved,Smartovateai Website,Deploy,Smartovateai Website,2025-07-10 00:00:00+00:00,41760.0
+Documentation and Handoff,2025-07-16 00:00:00+00:00,AB,To Do,Subul Platform,Plan,Subul Platform,2025-07-16 00:00:00+00:00,50400.0
+AWS Deployment: AWS Account of Caustaza,2025-07-21 00:00:00+00:00,RS,In Progress,Subul Platform,Deploy,Subul Platform,2025-07-21 00:00:00+00:00,57600.0
+Azure Deployment Backup: Smartovate Account,2025-07-21 00:00:00+00:00,FA,In Progress,Subul Platform,Deploy,Subul Platform,2025-07-21 00:00:00+00:00,57600.0
+Deployment and Finalization,2025-07-21 00:00:00+00:00,AN,Achieved,Smartovateai Website,Deploy,Smartovateai Website,2025-07-21 00:00:00+00:00,57600.0
+AWS Deployment Backup: AWS Account of Caustaza Group,2025-07-21 00:00:00+00:00,EA,In Progress,Subul Platform,Deploy,Subul Platform,2025-07-21 00:00:00+00:00,57600.0
+Azure Deployment Backup: Smartovate Account,2025-07-21 00:00:00+00:00,LB,In Progress,Subul Platform,Deploy,Subul Platform,2025-07-21 00:00:00+00:00,57600.0
+Final Team Review and Documentation,2025-07-23 00:00:00+00:00,WC,To Do,Smartovateai Website,Plan,Smartovateai Website,2025-07-23 00:00:00+00:00,60480.0
+Monitor and Evaluate Project,2025-07-25 00:00:00+00:00,AN,To Do,Smartovateai Website,Monitoring,Smartovateai Website,2025-07-25 00:00:00+00:00,63360.0
+Configure Domain,2025-07-29 00:00:00+00:00,WC,Achieved,Smartovateai Website,Build,Smartovateai Website,2025-07-29 00:00:00+00:00,69120.0
+Optimize Website Performance,2025-08-01 00:00:00+00:00,AZ,Achieved,Smartovateai Website,Monitoring,Smartovateai Website,2025-08-01 00:00:00+00:00,73440.0
+Fix Identified Bugs,2025-08-04 00:00:00+00:00,AB,In Progress,Smartovateai Website,Build,Smartovateai Website,2025-08-04 00:00:00+00:00,77760.0
